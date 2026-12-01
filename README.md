@@ -1,4 +1,4 @@
 # Fahad-demo
-this is my  first  demo Repos.
+this is my  first Git demo Repos.
 <br>
 Aouther- Mohd-fahad
